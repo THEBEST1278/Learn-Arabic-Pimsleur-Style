@@ -1,24 +1,23 @@
 :root {
-  /* Egypt's flag: its red for the main colour, green for listening. */
+  /* Arabic's green, from the Saudi flag, for the main colour; a deep blue for listening. */
   --bg: #f8f6f4;
   --surface: #ffffff;
-  --surface-2: #f1eae7;
+  --surface-2: #e9f0eb;
   --text: #1c1717;
   --muted: #5f5552;
-  --border: #e4dad6;
-  --accent: #b4232a;
+  --border: #d9e2dc;
+  --accent: #006c35;
   --accent-text: #ffffff;
-  --accent-soft: #fbe1e1;
-  --listen: #137038;
-  --speak: #b4232a;
+  --accent-soft: #d8eee0;
+  --listen: #1d5c9e;
+  --speak: #006c35;
   --grade: #8a6a00;
   --ok: #1e7a4c;
   --warn-bg: #fff3d6;
   --warn-text: #6b4a00;
-  --stone: #b4232a;
-  --flag-red: #ce1126;
+  --stone: #006c35;
+  --flag-green: #006c35;
   --flag-white: #ffffff;
-  --flag-black: #111111;
   /* The long vowel: 1st red, 2nd green, 3rd blue, 4th purple. */
   --t1: #d62f2f; --t2: #1d8a3a; --t3: #1f5fd0; --t4: #8a3cc0; --t0: #7d7470;
   --pitch-line: #b7aaa5;
@@ -27,7 +26,7 @@
   /* The language's own text (kept under the engine's old name): fonts with the Arabic letters. */
   --hebrew-font: "Noto Naskh Arabic", "Noto Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
-/* Dark mode: a soft saffron for the main colour, a light green for listening. */
+/* Dark mode: a light green for the main colour, a light blue for listening. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #111012;
@@ -36,31 +35,31 @@
     --text: #f3eff2;
     --muted: #b3a9b0;
     --border: #38323b;
-    --accent: #ff8a8a;
-    --accent-text: #2a0a0b;
-    --accent-soft: #4a1c1e;
-    --listen: #7fd6a0;
-    --speak: #ff8a8a;
+    --accent: #5fd393;
+    --accent-text: #03200f;
+    --accent-soft: #163a26;
+    --listen: #8cb8ff;
+    --speak: #5fd393;
     --grade: #ffd966;
     --ok: #6cc893;
     --warn-bg: #3a2f14;
     --warn-text: #f3d68a;
-    --stone: #ff8a8a;
+    --stone: #5fd393;
     --t1: #ff6b6b; --t2: #5fd47a; --t3: #6fa8ff; --t4: #cf8ef5; --t0: #a39a96;
     --pitch-line: #6e6470;
   }
 }
 :root[data-theme="dark"] {
   --bg: #111012; --surface: #1a181b; --surface-2: #25212a; --text: #f3eff2; --muted: #b3a9b0;
-  --border: #38323b; --accent: #ff8a8a; --accent-text: #2a0a0b; --accent-soft: #4a1c1e; --listen: #7fd6a0;
-  --speak: #ff8a8a; --grade: #ffd966; --ok: #6cc893; --warn-bg: #3a2f14; --warn-text: #f3d68a;
-  --stone: #ff8a8a; --t1: #ff6b6b; --t2: #5fd47a; --t3: #6fa8ff; --t4: #cf8ef5; --t0: #a39a96; --pitch-line: #6e6470;
+  --border: #38323b; --accent: #5fd393; --accent-text: #03200f; --accent-soft: #163a26; --listen: #8cb8ff;
+  --speak: #5fd393; --grade: #ffd966; --ok: #6cc893; --warn-bg: #3a2f14; --warn-text: #f3d68a;
+  --stone: #5fd393; --t1: #ff6b6b; --t2: #5fd47a; --t3: #6fa8ff; --t4: #cf8ef5; --t0: #a39a96; --pitch-line: #6e6470;
 }
 
-/* Across the top of every screen: the flag, red, white and black. */
+/* Across the top of every screen: green over a thin white line, as on the Saudi flag. */
 body::before {
   content: ""; position: fixed; top: 0; left: 0; right: 0; height: 6px; z-index: 50; pointer-events: none;
-  background: linear-gradient(180deg, var(--flag-red) 0 33.4%, var(--flag-white) 33.4% 66.7%, var(--flag-black) 66.7%);
+  background: linear-gradient(180deg, var(--flag-green) 0 66.6%, var(--flag-white) 66.6%);
   box-shadow: 0 1px 0 var(--border);
 }
 
