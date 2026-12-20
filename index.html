@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Cache-Control" content="no-cache">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Learn Egyptian Arabic by Ear</title>
+  <meta name="description" content="Free audio-first Egyptian Arabic course: listen, recall out loud, train your ear for long vowels and the throat sounds, learn the Arabic letters, and review with spaced repetition.">
+  <link rel="stylesheet" href="app/style.css?v=1">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#b4232a">
+  <link rel="icon" type="image/png" href="app/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="app/icons/apple-touch-icon.png">
+</head>
+<body>
+  <main>
+    <!-- First run -->
+    <section id="setup" class="view" hidden>
+      <header class="brand">
+        <h1>Learn Arabic by Ear</h1>
+        <p class="brand-he" lang="ar" dir="rtl">اِتْعَلِّم عَرَبي بِوِدْنَك</p>
+        <p class="muted">Listen. Recall out loud. Hear every sound. No reading needed.</p>
+      </header>
+      <div class="card">
+        <div id="existing" hidden>
+          <h2>Who's learning?</h2>
+          <div id="profileList" class="stack-buttons"></div>
+          <p class="divider-label">or add a new learner</p>
+        </div>
+        <label class="field">Your name
+          <input id="nameInput" type="text" autocomplete="given-name" maxlength="30">
+        </label>
+        <p>This is the Arabic of Cairo, the one heard in Egyptian films, songs and television all over the Arab world. In Arabic a man and a woman say many things differently, and you speak differently to a man and to a woman: a man says <span lang="ar">أنا تَعْبان</span>, I'm tired, and a woman <span lang="ar">أنا تَعْبانة</span>. Pick the voice you want to answer with, Karim's or Mona's, and you learn the forms for it. You hear both either way.</p>
+        <fieldset class="field partner" hidden>
+          <legend>Who will you mostly talk to?</legend>
+          <label class="check"><input type="radio" name="partner" value="male" checked> A man (also the form for a group or someone you don't know)</label>
+          <label class="check"><input type="radio" name="partner" value="female"> A woman</label>
+        </fieldset>
+        <p>Which voice should give your answers?</p>
+        <div class="row">
+          <button class="big" data-gender="male">Karim (a man's voice)</button>
+          <button class="big" data-gender="female">Mona (a woman's voice)</button>
+        </div>
+        <p class="muted small">No password needed. Your name is just for greetings; your progress is saved automatically.</p>
+        <details id="haveLink" class="small">
+          <summary>Already learning on another device?</summary>
+          <p>Type the name at the end of your personal link (it is under More › Offline &amp; sync › Your link, for example <i>dana-k3f9</i>), or paste the whole link. Your progress comes with it.</p>
+          <div class="row">
+            <input id="linkName" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="200" placeholder="your-link-name" aria-label="The name in your personal link">
+            <button id="openLink">Open</button>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Words: audio flashcards with spaced repetition -->
+    <section id="words" class="view" hidden>
+      <nav class="seg" role="tablist" aria-label="Words">
+        <button role="tab" data-pane="learn">Learn</button>
+        <button role="tab" data-pane="roots">Families</button>
+        <button role="tab" data-pane="progress">Progress</button>
+      </nav>
+      <div class="pane" data-pane="roots" role="tabpanel" hidden>
+        <p class="eyebrow">Words · how roots build words</p>
+        <h1 class="next-title">Word families</h1>
+        <p class="small">Arabic builds its words on roots: three consonants that carry a meaning. <span lang="ar">ك ت ب</span>, k-t-b, is writing: <span lang="ar">كِتاب</span>, a book; <span lang="ar">مَكْتَب</span>, an office, the place of writing. <span lang="ar">د ر س</span> is studying: <span lang="ar">مَدْرَسة</span>, a school; <span lang="ar">مُدَرِّس</span>, a teacher. Learn the root and you can guess the word. Tap a word to hear it. A word that belongs to a family also shows it when you tap it in the follow-along text.</p>
+        <div id="rootList" class="root-list"></div>
+      </div>
+      <div class="pane" data-pane="learn" role="tabpanel">
+        <p class="eyebrow"><button id="whoName" class="link who" title="Switch learner" aria-label="Switch learner"></button> · <span id="statStreak">0</span>-day streak</p>
+        <h1 class="next-title" id="nextUp"></h1>
+        <div class="stats">
+          <div><b id="statDue">0</b><span>reviews due</span></div>
+          <div><b id="statNew">0</b><span>new words</span></div>
+          <div><b id="statLearned">0</b><span>learned</span></div>
+        </div>
+        <button id="start" class="primary start">▶&nbsp; Start</button>
+        <div class="row split">
+          <button id="startReview">Review only</button>
+          <button id="startNew">New words only</button>
+        </div>
+        <p id="estimate" class="muted small center"></p>
+        <!-- Today: what to do next, in order, so the app never asks "where do I start?" -->
+        <div id="today" class="card today">
+          <div class="today-head">
+            <h2 class="card-title">Today</h2>
+            <button id="openGuide" class="link" type="button">How to use this app</button>
+          </div>
+          <ol id="todaySteps" class="today-steps"></ol>
+        </div>
+        <button id="statusChip" class="chip" type="button"></button>
+        <p id="voiceInfo" class="muted small"></p>
+        <p id="offlineNudge" class="muted small center" hidden><span id="offlineNudgeText"></span> <button id="offlineNudgeBtn" class="link">Download for offline</button></p>
+
+        <h2 class="card-title section-title">All words</h2>
+        <div id="wordsHome">
+          <div id="vocabPanel">
+            <input id="vocabSearch" type="search" placeholder="Search words" aria-label="Search words">
+            <div class="row tight">
+              <label class="check"><input id="vocabLearned" type="checkbox"> Learned only</label>
+              <label class="check"><input id="vocabRom" type="checkbox"> Transliteration</label>
+            </div>
+            <div id="vocabList"></div>
+          </div>
+        </div>
+      </div>
+      <div class="pane" data-pane="progress" role="tabpanel" hidden>
+        <div class="card">
+          <h2 class="card-title">Practice</h2>
+          <div id="activity" class="activity"></div>
+          <p id="totals" class="muted small"></p>
+        </div>
+        <div class="card">
+          <h2 class="card-title">Units</h2>
+          <p class="legend small"><i class="mastered"></i> mastered <i class="known"></i> known <i class="learning"></i> learning · ✓ talk lesson done</p>
+          <div id="units"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Talk: Pimsleur-style lessons -->
+    <section id="talk" class="view" hidden>
+      <nav class="seg" role="tablist" aria-label="Talk lessons by level">
+        <button role="tab" data-pane="A1">A1 · Beginner</button>
+        <button role="tab" data-pane="A2">A2 · Elementary</button>
+      </nav>
+      <p class="eyebrow">Talk · <span id="statTalk">0</span> lessons done</p>
+      <h1 class="next-title" id="talkNext"></h1>
+      <p id="talkScene" class="muted"></p>
+      <button id="startTalk" class="primary start">▶&nbsp; Start lesson</button>
+      <p id="talkEstimate" class="muted small center"></p>
+
+      <div class="pane" data-pane="A1" role="tabpanel"><div id="lessonListA1"></div></div>
+      <div class="pane" data-pane="A2" role="tabpanel" hidden><div id="lessonListA2"></div></div>
+    </section>
+
+    <!-- Song: learn lyrics -->
+    <section id="song" class="view" hidden>
+      <h1>Song</h1>
+      <p class="muted small">Learn a song line by line: its key words, each line built from the end, then "what comes next?", then the whole song spoken. Then sing along. These are a chant written for this course, two songs every Egyptian child knows, and Egypt's anthem <i>Biladi</i>, from 1923, free for everyone to sing.</p>
+      <label class="check"><input id="songRom" type="checkbox" checked> Show transliteration and meaning</label>
+      <p id="songIntro" class="muted small" hidden>No songs yet.</p>
+      <div id="songList"></div>
+    </section>
+
+    <!-- Letters: the script, as flashcards with spaced repetition -->
+    <section id="letters" class="view" hidden>
+      <nav class="seg" role="tablist" aria-label="Letters">
+        <button role="tab" data-pane="learn">Learn</button>
+        <button role="tab" data-pane="sounds">Sounds</button>
+        <button role="tab" data-pane="tones">Long and short</button>
+        <button role="tab" data-pane="read">Read</button>
+        <button role="tab" data-pane="progress">Progress</button>
+      </nav>
+      <div class="pane" data-pane="learn" role="tabpanel">
+        <p class="eyebrow">Letters · the Arabic alphabet</p>
+        <h1 class="next-title" id="lettersNext"></h1>
+        <div class="stats">
+          <div><b id="statLettersDue">0</b><span>reviews due</span></div>
+          <div><b id="statLettersNew">0</b><span>new letters</span></div>
+          <div><b id="statLettersLearned">0</b><span>learned</span></div>
+        </div>
+        <button id="startLetters" class="primary start">▶&nbsp; Start</button>
+        <div class="row split">
+          <button id="startLettersReview">Review only</button>
+          <button id="startLettersNew">New letters only</button>
+        </div>
+        <p id="lettersEstimate" class="muted small center"></p>
+        <p class="muted small">Arabic is written <b>right to left</b>, and most letters join the next one, so each has a few shapes: on its own, at the start, in the middle and at the end of a word (<span lang="ar">ب بـ ـبـ ـب</span>). Only the consonants and the long vowels are letters. The short vowels are small marks above and below (<span lang="ar">بَ</span> ba, <span lang="ar">بِ</span> bi, <span lang="ar">بُ</span> bu), and everyday Arabic leaves them out: you are expected to know the word. This course writes them all. This tab teaches the letters in groups, then the vowel marks and the signs. Two cards each: <i>How do you say this?</i> for reading, <i>Which letter makes this sound?</i> for writing. Turn on <b>Auto</b> to listen hands-free. <b>Long and short</b> shows why the length of a vowel matters. <b>Read</b> gives you phrases you already know by ear, in Arabic letters, to read aloud: after a week, without the vowel marks, as Egyptians write.</p>
+
+        <h2 class="card-title section-title">All the letters</h2>
+        <div id="lettersHome">
+          <div id="letterPanel">
+            <div id="letterList"></div>
+          </div>
+        </div>
+      </div>
+      <!-- Sounds: flashcards for the sound each letter makes -->
+      <div class="pane" data-pane="sounds" role="tabpanel" hidden>
+        <p class="eyebrow">Letters · the sound each one makes</p>
+        <h1 class="next-title">Letter sounds</h1>
+        <button id="startSounds" class="primary start">▶&nbsp; Start</button>
+        <p id="soundStats" class="muted small center"></p>
+        <p class="muted small">A letter comes up. Say how it sounds, then tap the card to turn it over: you see the sound, hear it in a key word and another word, and rate yourself <b>Again</b> or <b>Got it</b>. Each round brings a few new ones and more of the ones you missed. The letter stands out in each word (the <span lang="ar">ب</span> in <span lang="ar">باب</span>) and lights up while it is said: tap it or a word to hear it again. The list below has every letter: tap a row to hear it, or press <b>Practise</b> to go through one group.</p>
+        <h2 class="card-title section-title">All sounds</h2>
+        <div id="soundList"></div>
+      </div>
+      <!-- Long and short: vowel length, the chart, words that differ only by length, and the sounds that change -->
+      <div class="pane" data-pane="tones" role="tabpanel" hidden>
+        <p class="eyebrow">Letters · long and short vowels</p>
+        <h1 class="next-title">Long and short</h1>
+        <p class="small">Arabic has <b>short</b> vowels, a, i and u, written as small marks, and <b>long</b> ones, aa, ii and uu (and Cairo's ee and oo), written with a letter: <span lang="ar">ا</span>, <span lang="ar">ي</span>, <span lang="ar">و</span>. The long ones are held about twice as long, and the length is part of the word: <span lang="ar">كَتَب</span> katab is he wrote, <span lang="ar">كاتِب</span> kaatib is a writer. Here a word is drawn syllable by syllable with its long vowels raised, and a word with one long vowel gets the colour of where it is:</p>
+        <ol class="small tone-key">
+          <li class="tc-1"><svg viewBox="0 0 24 16" aria-hidden="true"><path d="M2 13 L3 13 L3 3 L9 3 L9 13 L22 13"/></svg><b>Long first.</b> <span class="muted"><span lang="ar">ساعة</span> <i>saa3a</i>, an hour; <span lang="ar">شارِع</span> <i>shaari3</i>, a street.</span></li>
+          <li class="tc-2"><svg viewBox="0 0 24 16" aria-hidden="true"><path d="M2 13 L7 13 L7 3 L13 3 L13 13 L22 13"/></svg><b>Long second.</b> <span class="muted"><span lang="ar">كِتاب</span> <i>kitaab</i>, a book; <span lang="ar">جَميل</span> <i>gamiil</i>, beautiful.</span></li>
+          <li class="tc-3"><svg viewBox="0 0 24 16" aria-hidden="true"><path d="M2 13 L12 13 L12 3 L18 3 L18 13 L22 13"/></svg><b>Long third.</b> <span class="muted"><span lang="ar">بُرْتُقان</span> <i>burtu2aan</i>, oranges.</span></li>
+        </ol>
+        <p class="small">A long vowel at the very end of a word is said short (<span lang="ar">أنا</span> is ana, I), and a doubled letter, with a shadda <span lang="ar">ّ</span>, is held: <span lang="ar">حَمام</span> 7amaam is pigeons, <span lang="ar">حَمّام</span> 7ammaam a bathroom. The cards below show the sounds Cairo says differently from how they are spelled, like <span lang="ar">ق</span>, said as a catch in the throat: <span lang="ar">قَهْوة</span> 2ahwa, coffee.</p>
+        <button id="startReadTone" class="primary start" hidden>▶&nbsp; Practise</button>
+        <p id="readToneStats" class="muted small center" hidden></p>
+        <h2 class="card-title section-title">Where the long vowel is</h2>
+        <p class="muted small">Words of two and three syllables with one long vowel, by where it is. Tap a word to hear it and see its syllables.</p>
+        <div id="toneChart" class="tone-chart"></div>
+        <div id="toneDetail" class="card tone-detail" hidden></div>
+        <h2 class="card-title section-title">Only the length is different</h2>
+        <div id="toneSets"></div>
+        <h2 class="card-title section-title">Sounds that change</h2>
+        <p class="muted small">The throat sounds <span lang="ar">ع</span> (3) and <span lang="ar">ح</span> (7), the heavy letters <span lang="ar">ص ض ط ظ</span>, Cairo's <span lang="ar">ق</span> and <span lang="ar">ج</span>, the article that turns into the next letter, and long and doubled sounds. The recordings say them the real way, so listen for it.</p>
+        <div id="toneChanges"></div>
+      </div>
+      <!-- Read: phrases already known by ear, in Arabic letters -->
+      <div class="pane" data-pane="read" role="tabpanel" hidden>
+        <p class="eyebrow">Letters · reading what you can already say</p>
+        <h1 class="next-title" id="readNext"></h1>
+        <div class="stats">
+          <div><b id="statReadDue">0</b><span>reviews due</span></div>
+          <div><b id="statReadNew">0</b><span>ready to read</span></div>
+          <div><b id="statReadDone">0</b><span>reading</span></div>
+        </div>
+        <button id="startRead" class="primary start">▶&nbsp; Start</button>
+        <p id="readEstimate" class="muted small center"></p>
+        <p class="muted small">You see a phrase you have already learned by ear, written in Arabic letters only, without the pronunciation guide (and after a week, without the vowel marks). Read it aloud, then pick what it means: the app checks your answer, plays the phrase and lights it up word by word. The shortest phrases come first. What you read correctly comes back after a few days, then weeks; a miss comes back tomorrow.</p>
+      </div>
+      <div class="pane" data-pane="progress" role="tabpanel" hidden>
+        <div class="card">
+          <h2 class="card-title">Letters</h2>
+          <p id="letterTotals" class="muted small"></p>
+          <p class="legend small"><i class="mastered"></i> mastered <i class="known"></i> known <i class="learning"></i> learning</p>
+          <div id="letterUnits"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Listen: ear training and new sentences, where the app checks the answer -->
+    <section id="ear" class="view" hidden>
+      <p class="eyebrow">Listen · the app checks every answer</p>
+      <h1>Train your ear</h1>
+      <div class="card">
+        <h2 class="card-title">To him or to her?</h2>
+        <p class="small">A phrase plays. Is it said to a man or to a woman? Listen for the ending: <span lang="ar">إزَّيَّك؟</span> izzayyak to a man, <span lang="ar">إزَّيِّك؟</span> izzayyik to a woman.</p>
+        <div id="earGenderStats" class="drill-stats"></div>
+        <button id="startEarGender" class="primary wide-btn">▶&nbsp; Start · 15 questions</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Long or short</h2>
+        <p class="small">A word plays, in one of the two voices. Which syllable has the long vowel? Then see its syllables with the long one drawn high, and hear it again. Some words differ only by the length: <span lang="ar">عَلَم</span> 3alam, a flag, and <span lang="ar">عالَم</span> 3aalam, the world.</p>
+        <div id="earToneStats" class="drill-stats"></div>
+        <button id="startEarTone" class="primary wide-btn">▶&nbsp; Start · 20 questions</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Tricky sounds</h2>
+        <p class="small">Pairs of words that differ by one sound an English ear easily misses: a throat h or a plain one (<span lang="ar">حَرَم</span>, a holy place; <span lang="ar">هَرَم</span>, a pyramid), ayn or none (<span lang="ar">عَلَم</span>, a flag; <span lang="ar">أَلَم</span>, pain), heavy or light (<span lang="ar">صيف</span>, summer; <span lang="ar">سيف</span>, a sword), short or long, single or doubled. Which one did you hear?</p>
+        <div id="earSoundStats" class="drill-stats"></div>
+        <button id="startEarSound" class="primary wide-btn">▶&nbsp; Start · 20 questions</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">New sentences</h2>
+        <p class="small">Sentences you have never heard, built from words you know. Listen, then pick the meaning. They are not in the lessons, so you have to understand them, not remember them.</p>
+        <p id="sentenceStats" class="muted small"></p>
+        <button id="startSentences" class="primary wide-btn">▶&nbsp; Start · 10 sentences</button>
+      </div>
+    </section>
+
+    <!-- More: settings, offline & sync, help -->
+    <section id="more" class="view" hidden>
+      <nav class="seg" role="tablist" aria-label="More">
+        <button role="tab" data-pane="settings">Settings</button>
+        <button role="tab" data-pane="sync">Offline &amp; sync</button>
+        <button role="tab" data-pane="help">Help</button>
+      </nav>
+      <div class="pane" data-pane="settings" role="tabpanel">
+        <div class="card">
+          <h2 class="card-title">Settings</h2>
+          <label class="field">My answers in the voice of
+            <select id="setGender"><option value="male">Karim</option><option value="female">Mona</option></select>
+          </label>
+          <label class="field" hidden>I'm talking to
+            <select id="setPartner"><option value="male">A man</option><option value="female">A woman</option></select>
+          </label>
+          <label class="field">Arabic voice for words
+            <select id="setVoice">
+              <option value="male">Karim only</option>
+              <option value="female">Mona only</option>
+              <option value="both">Both: hear each phrase in both voices</option>
+            </select>
+          </label>
+          <label class="check"><input id="setNative" type="checkbox"> Play native speaker recordings when there is one <span id="nativeCount" class="muted small"></span></label>
+          <label class="field">Arabic speaking speed <output id="rateVal"></output>
+            <input id="setRate" type="range" min="0.5" max="1.2" step="0.05">
+          </label>
+          <label class="field">Thinking pause <output id="pauseVal"></output>
+            <input id="setPause" type="range" min="2" max="10" step="1">
+          </label>
+          <label class="check"><input id="setMic" type="checkbox"> Check my answer with the microphone <span id="micNote" class="muted small"></span></label>
+          <label class="check"><input id="setHands" type="checkbox"> Auto mode for words: mark every card OK and keep going</label>
+          <label class="check"><input id="setFollow" type="checkbox"> Follow along: show the Arabic and the pronunciation guide as they're spoken, word by word</label>
+          <label class="check"><input id="setPeek" type="checkbox"> Show transliteration during sessions</label>
+          <div class="row">
+            <button id="testVoice">Test voice</button>
+          </div>
+        </div>
+        <div class="card">
+          <h2 class="card-title">Learner</h2>
+          <div class="row">
+            <button id="importBtn">Restore from a file</button>
+            <input id="importFile" type="file" accept="application/json,.json" hidden>
+          </div>
+          <div class="row">
+            <button id="switchUser" class="ghost">Switch learner</button>
+            <button id="reset" class="ghost danger">Reset progress</button>
+          </div>
+        </div>
+      </div>
+      <div class="pane" data-pane="sync" role="tabpanel" hidden>
+        <div class="card">
+          <h2 class="card-title">This device</h2>
+          <div class="row">
+            <button id="installBtn" class="primary" hidden>Install app</button>
+            <button id="offlineBtn" hidden>Download for offline</button>
+          </div>
+          <p id="offlineStatus" class="muted small"></p>
+          <p id="installHint" class="muted small" hidden>To install, open the browser menu (⋮) and choose <b>Install app</b> or <b>Add to Home screen</b>.</p>
+        </div>
+        <div class="card">
+          <h2 class="card-title">Your link</h2>
+          <p class="small">Open your personal link on any device to be you there. Your progress syncs live between all of them, nothing to set up.</p>
+          <p class="my-link"><a id="myLink" target="_blank" rel="noopener"></a></p>
+          <div class="row">
+            <button id="copyLink">Copy</button>
+            <button id="qrLink">Show QR code</button>
+            <button id="syncBtn">Sync now</button>
+          </div>
+          <div id="myQR" class="qr" hidden></div>
+          <p id="syncStatus" class="muted small"></p>
+        </div>
+        <details class="card">
+          <summary class="card-title">Backup file</summary>
+          <p class="small">Your progress is already synced. A file is a spare copy, or a way to move progress to a different name.</p>
+          <div class="row">
+            <button id="exportBtn">Back up now</button>
+          </div>
+          <div id="backupHelp" class="small" hidden>
+            <p><b>Saved <span id="backupFile"></span></b> to your Downloads.</p>
+          </div>
+        </details>
+      </div>
+      <div class="pane" data-pane="help" role="tabpanel" hidden>
+        <div class="card">
+          <h2 class="card-title">How to use this app</h2>
+          <p class="small">Every day press <b>Start</b> on Words (about 15 minutes). After each unit, do its <b>Talk</b> lesson. From week two add five minutes of <b>Letters</b>. Use <b>Listen</b> when you have spare minutes. The <b>Today</b> card on Words always says what's next.</p>
+          <button id="openGuide2" type="button">Show the short guide</button>
+        </div>
+        <div class="card">
+          <h2 class="card-title">How it works</h2>
+          <p class="small"><b>Words</b> is audio flashcards with spaced repetition. Every phrase has two cards: <i>What does this mean?</i> trains your ear, <i>How do you say…?</i> trains your mouth. Each card comes back just before you'd forget it. Rate it Again, Good or Easy; <b>Auto</b> hides the buttons, marks everything OK and keeps going. <b>I know this</b> skips a phrase for a week. <b>Learn</b> next to a unit in the list starts that unit now (and the daily Start carries on with it); <b>Replay</b> runs a finished unit again as practice, without changing when its words come back.</p>
+          <p class="small"><b>Letters</b> teaches the Arabic letters and vowel marks. <b>Letters › Long and short</b> shows the long and short vowels, the words that differ only by them, and the sounds that are said differently from how they are spelled. <b>Letters › Sounds</b> is quick flashcards for the letters. <b>Letters › Read</b> shows phrases you already know by ear, in Arabic letters, to read aloud.</p>
+          <p class="small"><b>Listen</b> is practice the app marks for you. <i>Long or short</i> trains your ear for the long vowels. <i>Tricky sounds</i> plays one of two words that differ by a single sound: a puff of air, the tongue curled back, a vowel through the nose. <i>New sentences</i> plays a sentence you have never heard, made from words you know, and asks what it means.</p>
+          <p class="small"><b>Words › Families</b> shows families of words that share a root: <span lang="ar">ك ت ب</span>, writing, in <span lang="ar">كِتاب</span> (a book) and <span lang="ar">مَكْتَب</span> (an office); <span lang="ar">س ل م</span>, peace, in <span lang="ar">سَلام</span> (hello) and <span lang="ar">مَعَ السَّلامة</span> (goodbye).</p>
+          <p class="small"><b>Song</b> teaches a song line by line, by ear, then links to it sung. A song's key words also join Words.</p>
+          <p class="small"><b>Talk</b> is a Pimsleur-style lesson for each unit, about 20–30 minutes, no buttons needed:</p>
+          <ol class="small">
+            <li><b>Opening conversation</b> between Karim and Mona at natural speed. Just listen.</li>
+            <li><b>Breakdown and reverse building.</b> Each line is explained and built from its last piece backwards, so the rhythm comes out right.</li>
+            <li><b>Anticipation.</b> You're asked to say a line or its meaning before you hear the answer. Use the pause.</li>
+            <li><b>Graduated recall.</b> Lines come back at growing intervals through the lesson, and a few from the previous lesson return at the start of the next.</li>
+            <li><b>Closing conversation</b> at natural speed. Notice how much more you catch.</li>
+          </ol>
+          <h3 class="card-title" style="margin-top:12px">Learning Egyptian Arabic fast</h3>
+          <ul class="small">
+            <li><b>Hold the long vowels.</b> aa, ii and uu are long, a, i and u short, and the length is part of the word: <span lang="ar">كَتَب</span> katab, he wrote; <span lang="ar">كاتِب</span> kaatib, a writer.</li>
+            <li><b>Use your throat.</b> 3 (ayn) is a squeeze deep in the throat, 7 a breathy h, kh the rasp of loch, and 2 the catch in uh-oh. They are real letters: leave one out and it is another word.</li>
+            <li><b>Always out loud.</b> Whispering or thinking the answer doesn't build the mouth memory you'll need.</li>
+            <li><b>Learn the endings as part of the phrase.</b> Arabic changes words for a man or a woman, both for who speaks (<span lang="ar">أنا تَعْبان</span>, a man tired; <span lang="ar">أنا تَعْبانة</span>, a woman) and for who you speak to (<span lang="ar">إزَّيَّك</span> to a man, <span lang="ar">إزَّيِّك</span> to a woman). Don't study tables at first: learn whole phrases, and the patterns come by ear.</li>
+            <li><b>Ears before mouth.</b> Understanding comes first; that's why the meaning card comes before the speaking card. Do <i>Long or short</i> and <i>Tricky sounds</i> a few minutes every day.</li>
+            <li><b>15 minutes every day</b> beats 2 hours on Sunday. Keep the streak.</li>
+            <li><b>Use it immediately.</b> Say today's phrases to an Egyptian friend, a shopkeeper, or yourself in the mirror.</li>
+          </ul>
+          <h3 class="card-title" style="margin-top:12px">The voices</h3>
+          <p class="small">The voices are Microsoft's Egyptian Arabic computer voices, Shakir (Karim here) and Salma (Mona). They are clear and natural, but they are not people, and now and then they say a word oddly. Recordings by Egyptian speakers replace them phrase by phrase as they come in: turn on <b>Play native speaker recordings</b> in Settings.</p>
+          <p class="muted small">Keys: <kbd>1</kbd> Again · <kbd>2</kbd> Good · <kbd>3</kbd> Easy · <kbd>N</kbd> next · <kbd>K</kbd> know it · <kbd>A</kbd> auto · <kbd>V</kbd> voice · <kbd>R</kbd> replay · <kbd>Space</kbd> pause · <kbd>Esc</kbd> end</p>
+        </div>
+        <p class="center small muted"><span id="appVersion"></span> · <button id="checkUpdate" class="link">Check for updates</button> <span id="updateStatus"></span></p>
+      </div>
+    </section>
+
+    <!-- Session (shared by Words and Talk) -->
+    <section id="session" class="view" hidden>
+      <div class="session-bar">
+        <button id="stop" class="icon" aria-label="End session" title="End session (Esc)">✕</button>
+        <div class="progress" aria-hidden="true"><div id="bar"></div></div>
+        <button id="autoBtn" class="icon wide" title="Auto: mark everything OK and keep going (A)" aria-pressed="false">Auto</button>
+        <button id="voiceBtn" class="icon wide" title="Switch voice (V)">Voice</button>
+        <button id="pause" class="icon" aria-label="Pause" title="Pause (Space)">⏸</button>
+      </div>
+      <p id="unit" class="muted small center"></p>
+      <div class="stage">
+        <div id="orb" data-stage="listen" aria-live="polite">
+          <span class="icon" aria-hidden="true"></span>
+          <span id="orbLabel">Listen</span>
+        </div>
+        <div id="glyph" class="glyph" data-stage="listen" hidden>
+          <span id="glyphText" class="char" lang="ar"></span>
+          <span id="glyphLabel" class="label">Listen</span>
+        </div>
+        <p id="prompt" class="prompt follow"></p>
+        <div id="lyric" class="lyric follow" hidden>
+          <p id="lyricTh" class="lyric-th" lang="ar"></p>
+          <p id="lyricRom" class="lyric-rom"></p>
+        </div>
+        <p id="peek" class="peek"></p>
+        <p id="readText" class="read-text" lang="ar" hidden></p>
+        <div id="reveal" class="reveal" hidden></div>
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+        <div id="choices" class="choices" hidden></div>
+        <p class="links">
+          <button id="knowLink" class="link">I know this</button>
+          <button id="replay" class="link">Replay</button>
+          <button id="nextLink" class="link">Next ▸</button>
+        </p>
+        <p id="count" class="muted small center"></p>
+      </div>
+      <div id="grades" class="bottombar grades" hidden>
+        <button data-grade="again">Again</button>
+        <button data-grade="good" class="primary">Good</button>
+        <button data-grade="easy">Easy</button>
+      </div>
+      <details id="sessionWordsBox" class="card">
+        <summary id="sessionWordsTitle">Word list</summary>
+        <div id="sessionWords"></div>
+      </details>
+    </section>
+  </main>
+
+  <!-- Letter card: one letter from the list, enlarged, with its details -->
+  <div id="letterCard" class="sheet follow" hidden>
+    <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="cardName">
+      <button id="cardClose" class="icon sheet-close" aria-label="Close">✕</button>
+      <div class="card-glyph-wrap"><span id="cardGlyph" class="card-glyph" lang="ar"></span></div>
+      <p id="cardName" class="card-name"></p>
+      <p id="cardDesc" class="muted"></p>
+      <p id="cardExample" class="card-example" hidden></p>
+      <div id="cardTones" class="card-tones" hidden></div>
+      <div class="row">
+        <button id="cardPrev" class="icon" aria-label="Previous letter">‹</button>
+        <button id="cardPlay" class="primary grow">▶&nbsp; Play</button>
+        <button id="cardNext" class="icon" aria-label="Next letter">›</button>
+      </div>
+    </div>
+  </div>
+
+  <nav id="tabbar" class="tabbar" hidden>
+    <button data-tab="words"><span aria-hidden="true">≡</span>Words</button>
+    <button data-tab="talk"><span aria-hidden="true">❝</span>Talk</button>
+    <button data-tab="ear"><span aria-hidden="true">∿</span>Listen</button>
+    <button data-tab="song"><span aria-hidden="true">♪</span>Song</button>
+    <button data-tab="letters"><span aria-hidden="true" class="tab-tone">ع</span>Letters</button>
+    <button data-tab="more"><span aria-hidden="true">⋯</span>More</button>
+  </nav>
+  <!-- How to use: shown once after setup, and from Words (How to use this app) and More › Help -->
+  <div id="guide" class="sheet" hidden>
+    <div class="sheet-card guide-card" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+      <button id="guideClose" class="icon sheet-close" aria-label="Close">✕</button>
+      <p class="eyebrow">How to use this app</p>
+      <h2 id="guideTitle">Fifteen minutes a day, out loud</h2>
+      <ol class="guide-steps">
+        <li><b>Every day: Words.</b> Press <b>Start</b>. You hear a phrase, say it out loud, then rate how it went. Each phrase comes back just before you'd forget it. About 15 minutes.</li>
+        <li><b>After each unit: Talk.</b> Once you've learned a unit's words, its Talk lesson puts them in a real conversation. 20 to 30 minutes, no buttons needed: good for a walk or a drive.</li>
+        <li><b>From week two: letters.</b> Five minutes a day of the <b>Letters</b> tab, to read Arabic, and of <b>Listen › Long or short</b> and <b>Tricky sounds</b>, so your ear catches the long vowels and the sounds English doesn't have.</li>
+        <li><b>When you have spare minutes: Listen.</b> Quick practice the app marks for you.</li>
+      </ol>
+      <p class="small">That's all you need. Word families, Progress and Settings are there when you're curious. The <b>Today</b> card on Words always says what to do next.</p>
+      <p class="small muted">Say everything out loud, even when you're not sure. Mistakes are how it sticks.</p>
+      <button id="guideDone" class="primary wide-btn">Got it</button>
+    </div>
+  </div>
+
+  <!-- Word card: a tapped word's meaning and where it comes from (app/etymology.js) -->
+  <div id="wordCard" class="word-card" role="dialog" aria-label="About this word" hidden>
+    <button id="wordCardClose" class="icon wc-close" aria-label="Close">✕</button>
+    <div id="wordCardBody"></div>
+  </div>
+
+  <script src="app/lang.js?v=1"></script>
+  <script src="app/course.js?v=1"></script>
+  <script src="app/dialogues.js?v=1"></script>
+  <script src="app/songs.js?v=1"></script>
+  <script src="app/letters.js?v=1"></script>
+  <script src="app/audio-manifest.js?v=1"></script>
+  <script src="app/audio-timing.js?v=1"></script>
+  <script src="app/native-audio.js?v=1"></script>
+  <script src="app/etymology.js?v=1"></script>
+  <script src="app/lexicon.js?v=1"></script>
+  <script src="app/tones.js?v=1"></script>
+  <script src="app/drills.js?v=1"></script>
+  <script src="app/app.js?v=1"></script>
+</body>
+</html>
