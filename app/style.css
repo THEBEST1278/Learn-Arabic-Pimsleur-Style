@@ -668,3 +668,9 @@ p > span[lang="sw"] { white-space: nowrap; }
 .tone-chart .tone-item .tw.stress { font-size: 1.1rem; }
 @media (min-width: 700px) { .tone-chart .tone-item .tw.stress { font-size: 1.5rem; } }
 .tone-item .rom, .tone-item .en { overflow-wrap: anywhere; }
+
+/* ---------- Anki deck note on the Words home ---------- */
+.anki-nudge { display: flex; align-items: flex-start; gap: 8px; margin-top: 12px; padding: 10px 12px 10px 16px; }
+.anki-nudge[hidden] { display: none; }
+.anki-nudge p { margin: 0; flex: 1; }
+.anki-nudge button.link { padding: 2px 6px; min-height: 0; color: var(--muted); text-decoration: none; }
