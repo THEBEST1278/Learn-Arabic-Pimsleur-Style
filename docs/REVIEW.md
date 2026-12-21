@@ -67,3 +67,12 @@ These are the phrases the author is least sure of:
 | `biladi` (song) | The anthem's chorus and first verse, from memory: please check them against the official text. It was published in 1923 (Sayed Darwish's music, Mohamed Younis el-Qadi's words), so it should be free to use: is that right? |
 | `the-best` and other comparisons | أحْسَن, أكْبَر, أرْخَص: right vowels? |
 | the voices | Shakir and Salma (ar-EG). The voices read ق as q, so the app sends them أ in its place (`tools/ar.py`): does that sound right? Where does it go wrong? |
+
+## The computer voices
+
+- **Mona's voice (Salma) says ج as j**, as in Standard Arabic, not the Cairo g: *gidiid* comes out
+  *jidiid*. No spelling makes her say g, so her recordings of phrases with ج are the first ones worth
+  replacing with a native recording (see [RECORDING-GUIDE.md](RECORDING-GUIDE.md)).
+- **Case endings:** both voices sometimes add Standard Arabic endings (*waladun* for *walad*). The
+  voices get a sukun on each word's last consonant to stop it (`tools/ar.py: tts`), which fixes most;
+  please note any phrase where you still hear one.

@@ -166,7 +166,14 @@ async def generate(sem, voice, folder, text, failures, timing):
                         bounds.append(chunk)
                 if not have_audio:
                     out.write_bytes(bytes(audio))
-                slot[tag] = word_timing(spoken[:len(text)] if len(spoken) >= len(text) else text, bounds)
+                # Timings are found in the text the voice was given, then each word end is moved to
+                # the same word's end in the real text (the voice text has added marks).
+                said = ru.tts(SAY.get(text, text))
+                flat = word_timing(said, bounds)
+                back = dict(zip(sorted(ru.word_ends(said)), sorted(ru.word_ends(text))))
+                for i in range(2, len(flat), 4):
+                    flat[i] = back.get(flat[i], -1) if flat[i] > 0 else flat[i]
+                slot[tag] = flat
                 print(f'{folder:6} {"timing " if have_audio else ""}{text}')
                 PROGRESS['n'] += 1
                 if PROGRESS['n'] % 200 == 0:  # save as it goes, so a stopped run loses little

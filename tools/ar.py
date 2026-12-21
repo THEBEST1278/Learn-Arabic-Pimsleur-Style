@@ -36,10 +36,25 @@ _said = json.loads(subprocess.check_output(['node', '-e', "process.stdout.write(
 KEEP_Q = {w for w, r in _said.items() if 'q' in r}
 
 
+# A word that ends in a bare consonant gets a sukun for the voices: without it both voices add the
+# Standard Arabic case endings Cairo doesn't say (وَلَد وِبِنْت came out waladun wa bintun). Not after
+# a vowel letter (ا ى ي و), ة or ه, where it changes nothing or makes it worse (ةْ is said -at).
+_NO_SUKUN = set('اأإآىيوةه')
+_MARKS = re.compile('[\u064B-\u0652\u0670]')
+
+
+def _final_sukun(w):
+    last = w[-1]
+    if _MARKS.match(last) or last in _NO_SUKUN or last == '-':
+        return w
+    return w + '\u0652'
+
+
 def tts(text):
-    """What the voices are given: the same text, the same length, with ق written as the catch in the
-    throat Cairo says (أ), except in the words that keep their q."""
+    """What the voices are given: ق written as the catch in the throat Cairo says (أ), except in the
+    words that keep their q, and a sukun on a word's last consonant (see _final_sukun). The same
+    words in the same order as the text; only marks are added."""
     def fix(m):
         w = m.group(0)
-        return w if w in KEEP_Q else w.replace('ق', 'أ')
+        return _final_sukun(w if w in KEEP_Q else w.replace('ق', 'أ'))
     return WORD_RE.sub(fix, text)
