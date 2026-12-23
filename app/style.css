@@ -69,7 +69,10 @@ body::before {
 /* Arabic inside the English page. */
 [lang="ar"] { font-family: var(--hebrew-font); }
 /* Arabic inside an English sentence keeps its own order, punctuation and all. */
-:is(span, i, b, bdi)[lang="ar"] { unicode-bidi: isolate; }
+:is(span, i, b, bdi)[lang="ar"] { unicode-bidi: isolate; direction: rtl; }
+/* The line being said reads right to left, so its ! ends up on the left. */
+.lyric-th { direction: rtl; }
+.vocab-follow .lyric-th { text-align: left; }
 .brand-he { font-size: 1.6rem; color: var(--stone); margin: 0 0 4px; }
 fieldset.partner { border: 0; padding: 0; margin: 12px 0; display: grid; gap: 6px; }
 fieldset.partner legend { padding: 0; margin-bottom: 4px; }
@@ -338,8 +341,8 @@ button.link.who::after { content: ' ▾'; color: var(--muted); }
 .stage.has-glyph #orb { display: none; }
 .glyph .char {
   display: flex; align-items: center; justify-content: center;
-  min-width: 180px; min-height: 180px; padding: 0 28px;
-  font-size: 6.5rem; line-height: 1.25; color: var(--text);
+  min-width: 180px; min-height: 180px; padding: 0 16px;
+  font-size: clamp(3.4rem, 17vw, 6rem); /* the four shapes of a letter fit side by side */ line-height: 1.25; color: var(--text);
   font-family: var(--hebrew-font);
   border: 3px solid var(--c); border-radius: 28px; background: var(--surface);
   transition: border-color 0.3s;
