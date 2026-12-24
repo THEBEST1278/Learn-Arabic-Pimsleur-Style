@@ -21,7 +21,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `447098821d` | صَباح الخَيْر! | Sabaa7 il-kheer! | good morning |  |
 | `6a1f084980` | صَباح النّور! | Sabaa7 in-nuur! | good morning (the answer) |  |
 | `5ec638a11f` | مَسا الخَيْر! | masa l-kheer! | good evening |  |
-| `447e65cef7` | أنا اِسْمي مُنى. | ana ismi muna. | my name is {Karim/Mona} |  |
+| `447e65cef7` | أنا اِسْمي مُنى. | ana ismi muna. | my name is Mona |  |
 | `7dd9ecbb2f` | اِسْمَك إيه؟ | ismak eeh? | what's your name? (to a man) |  |
 | `c6d6d2bac5` | إيه | eeh | example in the note for: what's your name? |  |
 | `7444cb9660` | اِسْمِك إيه؟ | ismik eeh? | what's your name? (to a woman) |  |
@@ -44,8 +44,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `0b4d189898` | أشوفِك بُكْرة! | ashuufik bukra! | see you tomorrow! (to a woman) |  |
 | `777867805a` | تِصْبَح عَلى خَيْر. | tiSba7 3ala kheer. | good night (to a man) |  |
 | `5aa923c9eb` | تِصْبَحي عَلى خَيْر. | tiSba7i 3ala kheer. | good night (to a woman) |  |
-| `0ae3774ba0` | وَعَلَيْكُم السَّلام! أنا اِسْمي مُنى. اِسْمَك إيه؟ | wa3aleekum is-salaam! ana ismi muna. ismak eeh? | conversation: And peace be upon you! My name is {Karim/Mona}. What's your name? |  |
-| `849a7f81b2` | أنا اِسْمي سارة. فُرْصة سَعيدة! | ana ismi saara. furSa sa3iida! | conversation: My name is {Ahmed/Sara}. Nice to meet you! |  |
+| `0ae3774ba0` | وَعَلَيْكُم السَّلام! أنا اِسْمي مُنى. اِسْمَك إيه؟ | wa3aleekum is-salaam! ana ismi muna. ismak eeh? | conversation: And peace be upon you! My name is Mona. What's your name? |  |
+| `849a7f81b2` | أنا اِسْمي سارة. فُرْصة سَعيدة! | ana ismi saara. furSa sa3iida! | conversation: My name is Sara. Nice to meet you! |  |
 | `c188bef997` | فُرْصة سَعيدة! إزَّيَّك؟ | furSa sa3iida! izzayyak? | conversation: Nice to meet you! How are you? |  |
 | `db8a16e311` | الحَمْدُ لِلّه، كْوَيِّسة. وِ إنْتَ؟ | il-7amdu lillaah, kwayyisa. wi inta? | conversation: I'm fine, thank God. And you? |  |
 | `2b1cd0ea06` | أنا كْوَيِّسة، شُكْرًا. أشوفَك بُكْرة! | ana kwayyisa, shukran. ashuufak bukra! | conversation: I'm fine, thanks. See you tomorrow! |  |
@@ -413,7 +413,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `71fc181e8f` | فين الأسانْسير؟ | feen il-asaansiir? | where is the lift? |  |
 | `00a37b54e2` | مَسا الخَيْر. عَنْدي حَجْز. | masa l-kheer. 3andi 7agz. | conversation: Good evening. I have a reservation. |  |
 | `9e04a03d38` | بِاسْم مين؟ | bism miin? | conversation: In what name? |  |
-| `a2aecb2062` | بِاسْم مُنى. | bism muna. | conversation: In the name of {Karim/Mona}. |  |
+| `a2aecb2062` | بِاسْم مُنى. | bism muna. | conversation: In the name of Mona. |  |
 | `8f45d6e18d` | أيْوَه، أوضة لِواحِد، تَلات لَيَالي. | aywa, ooDa liwaa7id, talaat layaali. | conversation: Yes, a single room, three nights. |  |
 | `a052b4384f` | أيْوَه، مِن سَبْعة لِعَشَرة. دَه المُفْتاح. | aywa, min sab3a li3ashara. da l-muftaa7. | conversation: Yes, from seven to ten. Here is the key. |  |
 | `066bc25f94` | شُكْرًا. والباسْوَرْد بِتاع الواي فاي إيه؟ | shukran. wil-baasward bitaa3 il-waay faay eeh? | conversation: Thanks. And what's the Wi-Fi password? |  |
@@ -672,7 +672,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `87953f676b` | هَكَلِّمَك بَعْدين. | hakallimak ba3diin. | I'll call later |  |
 | `078ced464a` | مِش سامْعَك. | mish saam3ak. | I can't hear you |  |
 | `1f4142cff6` | ماشي، سَلام! | maashi, salaam! | OK, bye! |  |
-| `0a37111133` | ألو، مُمْكِن أكَلِّم كَريم؟ | alu, mumkin akallim kariim? | conversation: Hello, can I speak to {Karim/Mona}? |  |
+| `0a37111133` | ألو، مُمْكِن أكَلِّم كَريم؟ | alu, mumkin akallim kariim? | conversation: Hello, can I speak to Mona? |  |
 | `befb80ed1a` | أنا صاحْبِتْها. | ana Saa7bitha. | conversation: I'm a friend. |  |
 | `724ad10cdc` | ثانْيَة واحْدة… لَأ، مِش هِنا دِلْوَقْتي. | saanya waa7da… la2, mish hina dilwa2ti. | conversation: One moment… No, not here right now. |  |
 | `4cb692db5a` | ماشي، هَكَلِّمُه بَعْدين. شُكْرًا! | maashi, hakallimu ba3diin. shukran! | conversation: OK, I'll call later. Thanks! |  |
