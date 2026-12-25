@@ -78,7 +78,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `99c9b09851` | دي اِسْمَها إيه بِالعَرَبي؟ | di ismaha eeh bil-3arabi? | what do you call this in Arabic? |  |
 | `504c3f8e2c` | ماشي. | maashi. | OK; all right |  |
 | `83b76d8d51` | طَبْعًا. | Tab3an. | of course |  |
-| `0670b1bd16` | لَوْ سَمَحْت، المِتْرو فين؟ | law sama7t, il-mitru feen? | conversation: Excuse me, where is the metro? |  |
+| `78f49d74cf` | لَوْ سَمَحْتي، المِتْرو فين؟ | law sama7ti, il-mitru feen? | conversation: Excuse me, where is the metro? |  |
 | `e9ba088423` | آسِف، مِش فاهِم. | aasif, mish faahim. | conversation: Sorry, I don't understand. |  |
 | `8897212179` | بِتِتْكَلِّمي عَرَبي؟ | bititkallimi 3arabi? | conversation: Do you speak Arabic? |  |
 | `f38826958c` | بَتْكَلِّم عَرَبي شْوَيَّة. اِتْكَلِّمي بِالرّاحة، لَوْ سَمَحْتي. | batkallim 3arabi shwayya. itkallimi bir-raa7a, law sama7ti. | conversation: I speak a little Arabic. Speak slowly, please. |  |
@@ -143,7 +143,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d99e4fd21a` | لَوْ سَمَحْتي، دَه بِكام؟ | law sama7ti, da bikaam? | conversation: Excuse me, how much is this? |  |
 | `e95784c9db` | خَمْسُميت جِنَيْه. | khamsumiit gineeh. | conversation: Five hundred pounds. |  |
 | `871347c4af` | دَه غالي أوي! نَزِّلي شْوَيَّة. | da ghaali awi! nazzili shwayya. | conversation: That's very expensive! Come down a bit. |  |
-| `63df271ad0` | عَشانَك، أرْبَعْميت. | 3ashaanak, arba3miit. | conversation: For you, four hundred. |  |
+| `603512d886` | عَشانِك، أرْبَعْميت. | 3ashaanik, arba3miit. | conversation: For you, four hundred. |  |
 | `ab8562c7c2` | لَأ، كاش بَسّ. | la2, kaash bass. | conversation: No, cash only. |  |
 | `ed98a3239a` | ماشي. اِتْفَضَّلي. خَلّي الباقي. | maashi. itfaDDali. khalli il-baa2i. | conversation: OK. Here you are. Keep the change. |  |
 
@@ -304,7 +304,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `be34913068` | وِنُصّ كيلو بُرْتُقان. الكيلو بِكام؟ | winuSS kiilu burtu2aan. il-kiilu bikaam? | conversation: And half a kilo of oranges. How much is a kilo? |  |
 | `4c3203fc64` | عِشْرين جِنَيْه. | 3ishriin gineeh. | conversation: Twenty pounds. |  |
 | `08adb1b204` | كِتير كِده! آخِر كَلام؟ | kitiir kida! aakhir kalaam? | conversation: That's too much! Your final price? |  |
-| `05da34d25c` | عَشانَك، خَمَسْتاشَر. | 3ashaanak, khamastaashar. | conversation: For you, fifteen. |  |
+| `754b9f0262` | عَشانِك، خَمَسْتاشَر. | 3ashaanik, khamastaashar. | conversation: For you, fifteen. |  |
 | `d74ea8b9b9` | ماشي، هاخُدُه. | maashi, haakhudu. | conversation: OK, I'll take it. |  |
 
 ## Unit 10 · Directions
@@ -567,7 +567,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `70a83dff28` | السّاعة سِتّة ورُبْع. | is-saa3a sitta wirub3. | conversation: It's a quarter past six. |  |
 | `53ef1671eb` | الفيلْم السّاعة سَبْعة، صَحّ؟ | il-fiilm is-saa3a sab3a, Sa77? | conversation: The film is at seven, right? |  |
 | `71c4d58663` | أيْوَه. أنا جاي كَمان رُبْع ساعة. | aywa. ana gaay kamaan rub3 saa3a. | conversation: Yes. I'll be there in a quarter of an hour. |  |
-| `feaaee6bcd` | مَتِتْأخَّرْش! | matit2akhkharsh! | conversation: Don't be late! |  |
+| `1c3a241af2` | مَتِتْأخَّريش! | matit2akhkhariish! | conversation: Don't be late! |  |
 | `c8115295f1` | حاضِر! | 7aaDir! | conversation: Right! |  |
 
 ## Unit 19 · Weather
@@ -617,11 +617,11 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d61bf7b2fe` | بَحِبِّك. | ba7ibbik. | I love you (to a woman) |  |
 | `f8f71ddf98` | الحَمْدُ لِلّه. | il-7amdu lillaah. | I'm glad to hear it |  |
 | `ef7f10998e` | أنا مَشْغول. | ana mashghuul. | I'm busy |  |
-| `4e26a2f95a` | مالَك؟ إنْتِ كْوَيِّسة؟ | maalak? inti kwayyisa? | conversation: What's wrong? Are you OK? |  |
+| `4bd43b9458` | مالِك؟ إنْتِ كْوَيِّسة؟ | maalik? inti kwayyisa? | conversation: What's wrong? Are you OK? |  |
 | `9ced279814` | أنا تَعْبان وقَلْقان شْوَيَّة. | ana ta3baan w2al2aan shwayya. | conversation: I'm tired and a little worried. |  |
 | `4a3e104ddc` | عَنْدي اِمْتِحان بُكْرة. | 3andi imti7aan bukra. | conversation: I have an exam tomorrow. |  |
 | `c7fcdd72b3` | مَتِقْلَقيش! إنْ شاءَ الله خَيْر. | mati2la2iish! in shaa2 allaah kheer. | conversation: Don't worry! It'll be fine, God willing. |  |
-| `84cd132ff3` | شُكْرًا. إنْتِ صاحْبة جَدَع. | shukran. inti Saa7ba gada3. | conversation: Thanks. You're a real friend. |  |
+| `890203f97b` | شُكْرًا. إنْتِ صاحْبة جَدَعة. | shukran. inti Saa7ba gada3a. | conversation: Thanks. You're a real friend. |  |
 
 ## Unit 21 · Health
 
@@ -650,9 +650,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `df86d0d9eb` | عَنْدي صُداع وسُخونِيَّة. | 3andi Sudaa3 wisukhuuniyya. | conversation: I have a headache and a fever. |  |
 | `cb4d09e166` | مِن إمْتى؟ | min imta? | conversation: Since when? |  |
 | `817b631959` | مِن إمْبارِح. | min imbaari7. | conversation: Since yesterday. |  |
-| `ef3fd6f0b0` | خُد دَه، حَبّاية كُلّ سِتّ ساعات. ولازِم تِرْتاحي. | khud da, 7abbaaya kull sitt saa3aat. wilaazim tirtaa7i. | conversation: Take this, one tablet every six hours. And you must rest. |  |
+| `b05ab1fb5f` | خُدي دَه، حَبّاية كُلّ سِتّ ساعات. ولازِم تِرْتاحي. | khudi da, 7abbaaya kull sitt saa3aat. wilaazim tirtaa7i. | conversation: Take this, one tablet every six hours. And you must rest. |  |
 | `eb6dcf980c` | شُكْرًا. بِكام؟ | shukran. bikaam? | conversation: Thanks. How much? |  |
-| `6d210ddc25` | تَلاتين جِنَيْه. سَلامْتَك! | talaatiin gineeh. salaamtak! | conversation: Thirty pounds. Get well soon! |  |
+| `0694c52609` | تَلاتين جِنَيْه. سَلامْتِك! | talaatiin gineeh. salaamtik! | conversation: Thirty pounds. Get well soon! |  |
 
 ## Unit 22 · On the phone
 
@@ -673,10 +673,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `87953f676b` | هَكَلِّمَك بَعْدين. | hakallimak ba3diin. | I'll call later |  |
 | `078ced464a` | مِش سامْعَك. | mish saam3ak. | I can't hear you |  |
 | `1f4142cff6` | ماشي، سَلام! | maashi, salaam! | OK, bye! |  |
-| `fab2c51626` | ألو، مُمْكِن أكَلِّم مُنى؟ | alu, mumkin akallim muna? | conversation: Hello, can I speak to Karim? |  |
-| `8c62ed9db4` | أنا صاحْبُه. | ana Saa7bu. | conversation: I'm a friend. |  |
+| `fab2c51626` | ألو، مُمْكِن أكَلِّم مُنى؟ | alu, mumkin akallim muna? | conversation: Hello, can I speak to Mona? |  |
+| `52cda659a1` | أنا صاحِبْها. | ana Saa7ibha. | conversation: I'm a friend of hers. |  |
 | `724ad10cdc` | ثانْيَة واحْدة… لَأ، مِش هِنا دِلْوَقْتي. | saanya waa7da… la2, mish hina dilwa2ti. | conversation: One moment… No, not here right now. |  |
-| `4cb692db5a` | ماشي، هَكَلِّمُه بَعْدين. شُكْرًا! | maashi, hakallimu ba3diin. shukran! | conversation: OK, I'll call later. Thanks! |  |
+| `00246392ba` | ماشي، هَكَلِّمْها بَعْدين. شُكْرًا! | maashi, hakallimha ba3diin. shukran! | conversation: OK, I'll call her later. Thanks! |  |
 
 ## Unit 23 · In the city
 
@@ -728,8 +728,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `92ccedb764` | رَمَضان كَريم! | ramaDaan kariim! | Ramadan Kareem! |  |
 | `d5cb201758` | الله أكْرَم | allaah akram | example in the note for: Ramadan Kareem! |  |
 | `2669d24755` | سَلام. | salaam. | peace |  |
-| `9ffd1708a8` | كُلّ سَنة وإنْتِ طَيِّب! | kull sana winti Tayyib! | conversation: Happy Eid! (May you be well every year!) |  |
-| `ca0c636d84` | وإنْتِ طَيِّب! | winti Tayyib! | conversation: And you too! |  |
+| `b33b376943` | كُلّ سَنة وإنْتِ طَيِّبة! | kull sana winti Tayyiba! | conversation: Happy Eid! (May you be well every year!) |  |
+| `30b4d656c8` | وإنْتِ طَيِّبة! | winti Tayyiba! | conversation: And you too! |  |
 | `e5e4d56a41` | هَتِعْمِلي إيه في العيد؟ | hati3mili eeh fi l-3iid? | conversation: What will you do for Eid? |  |
 | `72e556306e` | هَزور صُحابي. وِ إنْتِ؟ | hazuur Su7aabi. wi inti? | conversation: I'll visit my friends. And you? |  |
 | `d93f2a5a08` | هَروح لِعيلْتي في الصَّعيد، إنْ شاءَ الله. | haruu7 li3iilti fi S-Sa3iid, in shaa2 allaah. | conversation: I'll go to my family in Upper Egypt, God willing. |  |
@@ -789,7 +789,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2b12663946` | اُقْعُدي. الأكْل جاهِز! | u23udi. il-akl gaahiz! | conversation: Sit down. The food is ready! |  |
 | `1e964d7efa` | الأكْل تُحْفة! | il-akl tu7fa! | conversation: The food is amazing! |  |
 | `1b0035ac46` | كُلي، كُلي! كَمان شْوَيَّة؟ | kuli, kuli! kamaan shwayya? | conversation: Eat, eat! A little more? |  |
-| `56e61fcabc` | لَأ، شُكْرًا، شِبِعْت. تِسْلَم إيدَك! | la2, shukran, shibi3t. tislam iidak! | conversation: No, thank you, I'm full. Bless your hands! |  |
+| `294cdfb430` | لَأ، شُكْرًا، شِبِعْت. تِسْلَم إيدِك! | la2, shukran, shibi3t. tislam iidik! | conversation: No, thank you, I'm full. Bless your hands! |  |
 
 ## Unit 27 · Problems
 
@@ -815,7 +815,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `35ee85adec` | النَّهارْده الصُّبْح، في المِتْرو. | in-nahaarda S-Sub7, fi l-mitru. | conversation: This morning, on the metro. |  |
 | `d92c7af8fd` | موبايْل إيه؟ | muubaayl eeh? | conversation: What phone? |  |
 | `a733774c7f` | موبايْل إسْوِد. أعْمِل إيه؟ | muubaayl iswid. a3mil eeh? | conversation: A black phone. What should I do? |  |
-| `0045af8eba` | اُكْتُبي اِسْمَك ورَقَمَك هِنا. | uktubi ismak wira2amak hina. | conversation: Write your name and your number here. |  |
+| `9db2f57642` | اُكْتُبي اِسْمِك ورَقَمِك هِنا. | uktubi ismik wira2amik hina. | conversation: Write your name and your number here. |  |
 
 ## Unit 28 · Opinions
 
@@ -835,7 +835,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `90fb59857c` | حِلْو وَلّا وِحِش؟ | 7ilw walla wi7ish? | good or bad? |  |
 | `686944126e` | دَه مُهِمّ. | da muhimm. | it's important |  |
 | `7b76a6f6f0` | مِش مُهِمّ. | mish muhimm. | it doesn't matter |  |
-| `e0cd1eedf7` | رَأْيَك إيه في الفيلْم؟ | ra2yak eeh fi l-fiilm? | conversation: What did you think of the film? |  |
+| `823e1f5496` | رَأْيِك إيه في الفيلْم؟ | ra2yik eeh fi l-fiilm? | conversation: What did you think of the film? |  |
 | `4537ca6ede` | عَجَبْني أوي! وِ إنْتِ؟ | 3agabni awi! wi inti? | conversation: I liked it a lot! And you? |  |
 | `d1d9ea213c` | في رَأْيي، كان طَوِيل شْوَيَّة. | fi ra2yi, kaan Tawiil shwayya. | conversation: In my opinion it was a bit long. |  |
 | `b04fd5e757` | عَنْدِك حَقّ، بَسّ المَزّيكا كانِت حِلْوة. | 3andik 7a22, bass il-mazziika kaanit 7ilwa. | conversation: You're right, but the music was nice. |  |
@@ -860,7 +860,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f8ee387848` | أنا في أجازة. | ana fi agaaza. | I'm on holiday |  |
 | `3cda7a7930` | بَشْتَغَل في مَكْتَب في وَسَط البَلَد. وِ إنْتِ؟ | bashtaghal fi maktab fi wasaT il-balad. wi inti? | conversation: I work in an office downtown. And you? |  |
 | `13fe549cad` | أنا دُكْتور. بَشْتَغَل في مُسْتَشْفى. | ana duktuur. bashtaghal fi mustashfa. | conversation: I'm a doctor. I work at a hospital. |  |
-| `a9b554aa48` | بِتْحِبّي شُغْلَك؟ | bit7ibbi shughlak? | conversation: Do you like your job? |  |
+| `50efd13eb8` | بِتْحِبّي شُغْلِك؟ | bit7ibbi shughlik? | conversation: Do you like your job? |  |
 | `5ecd9bce23` | أيْوَه، بَسّ عَنْدي شُغْل كِتير أوي. | aywa, bass 3andi shughl kitiir awi. | conversation: Yes, but I have a lot of work. |  |
 | `8669e9a12f` | رَبِّنا يِكون في العَوْن! | rabbina yikuun fi l-3oon! | conversation: God help you! |  |
 
@@ -915,9 +915,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `867c16f621` | قابِلْت صاحْبي القَديم. | 2aabilt Saa7bi il-2adiim. | I met an old friend |  |
 | `3aeb9b7cf8` | عَمَلْتي إيه في الأجازة؟ | 3amalti eeh fi l-agaaza? | conversation: What did you do on your days off? |  |
 | `86f134598a` | رُحْت الأُقْصُر بِالقَطْر. | ru7t il-u2Sur bil-2aTr. | conversation: I went to Luxor by train. |  |
-| `7215ed1df0` | بِجَدّ؟ وشُفْت إيه؟ | bigadd? wishuft eeh? | conversation: Really? And what did you see? |  |
+| `95e79c9325` | بِجَدّ؟ وشُفْتي إيه؟ | bigadd? wishufti eeh? | conversation: Really? And what did you see? |  |
 | `650c04d12d` | شُفْت مَعابِد كِتير، وكَلْت أكْل صَعيدي. | shuft ma3aabid kitiir, wikalt akl Sa3iidi. | conversation: I saw lots of temples, and I ate Upper Egyptian food. |  |
-| `0e4f796801` | ورِجِعْت إمْتى؟ | wirigi3t imta? | conversation: And when did you get back? |  |
+| `6ddffaaf0f` | ورِجِعْتي إمْتى؟ | wirigi3ti imta? | conversation: And when did you get back? |  |
 | `a4082514ba` | رِجِعْت إمْبارِح بِاللَّيْل. كانِت رِحْلة حِلْوة أوي. | rigi3t imbaari7 bil-leel. kaanit ri7la 7ilwa awi. | conversation: I got back last night. It was a lovely trip. |  |
 
 ## Unit 32 · Plans
@@ -942,7 +942,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b8a4c5c243` | نِتْقابِل يَوْم الجُمْعة. | nit2aabil yoom il-gum3a. | let's meet on Friday |  |
 | `3fc1249a61` | هَتِعْمِلي إيه الصَّيْف الجّاي؟ | hati3mili eeh iS-Seef ig-gaay? | conversation: What will you do next summer? |  |
 | `4b02f1890b` | هَروح أسْوان، وبَعْدين هَرْجَع القاهِرة. | haruu7 aswaan, wiba3diin harga3 il-2aahira. | conversation: I'll go to Aswan, and then I'll come back to Cairo. |  |
-| `2427bc1fc6` | وهَتِتْعَلِّم عَرَبي أكْتَر؟ | wihatit3allim 3arabi aktar? | conversation: And will you learn more Arabic? |  |
+| `0091176be3` | وهَتِتْعَلِّمي عَرَبي أكْتَر؟ | wihatit3allimi 3arabi aktar? | conversation: And will you learn more Arabic? |  |
 | `86b3474b58` | أكيد! هَدْرِس كُلّ يَوْم. | akiid! hadris kull yoom. | conversation: Of course! I'll study every day. |  |
 | `70fb8f6abe` | ما شاءَ الله! بُكْرة هَتِتْكَلِّمي زَيّ المَصْرِيّين. | ma shaa2 allaah! bukra hatitkallimi zayy il-maSriyyiin. | conversation: Mashallah! Soon you'll speak like the Egyptians. |  |
 | `9410389821` | يا رَيْت! | ya reet! | conversation: I hope so! |  |
@@ -966,8 +966,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `08c195c57e` | هُوَّ بِيْسوق. | huwwa biisuu2. | he's driving |  |
 | `39372ed85c` | باكُل. وِ إنْتِ؟ | baakul. wi inti? | conversation: I'm eating. And you? |  |
 | `97028c1e67` | أنا في السِّكّة. مِسْتَنْياني؟ | ana fi s-sikka. mistanyaani? | conversation: I'm on my way. Are you waiting for me? |  |
-| `523666117e` | أيْوَه، أنا مِسْتَنّيك في القَهْوة. | aywa, ana mistanniik fi l-2ahwa. | conversation: Yes, I'm waiting for you at the café. |  |
-| `8923b0474b` | خَمَس دَقايِق وأكون عَنْدَك. | khamas da2aayi2 wakuun 3andak. | conversation: Five minutes and I'll be there. |  |
+| `72b4b86563` | أيْوَه، أنا مِسْتَنّيكي في القَهْوة. | aywa, ana mistanniiki fi l-2ahwa. | conversation: Yes, I'm waiting for you at the café. |  |
+| `a9c6e2d383` | خَمَس دَقايِق وأكون عَنْدِك. | khamas da2aayi2 wakuun 3andik. | conversation: Five minutes and I'll be there. |  |
 | `2aedfb3118` | ماشي، يَلّا! | maashi, yalla! | conversation: OK, come on! |  |
 
 ## Unit 34 · Comparing

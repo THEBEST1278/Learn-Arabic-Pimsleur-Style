@@ -672,10 +672,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `87953f676b` | هَكَلِّمَك بَعْدين. | hakallimak ba3diin. | I'll call later |  |
 | `078ced464a` | مِش سامْعَك. | mish saam3ak. | I can't hear you |  |
 | `1f4142cff6` | ماشي، سَلام! | maashi, salaam! | OK, bye! |  |
-| `0a37111133` | ألو، مُمْكِن أكَلِّم كَريم؟ | alu, mumkin akallim kariim? | conversation: Hello, can I speak to Mona? |  |
-| `befb80ed1a` | أنا صاحْبِتْها. | ana Saa7bitha. | conversation: I'm a friend. |  |
+| `0a37111133` | ألو، مُمْكِن أكَلِّم كَريم؟ | alu, mumkin akallim kariim? | conversation: Hello, can I speak to Karim? |  |
+| `fce1644fbd` | أنا صاحْبِتُه. | ana Saa7bitu. | conversation: I'm a friend of his. |  |
 | `724ad10cdc` | ثانْيَة واحْدة… لَأ، مِش هِنا دِلْوَقْتي. | saanya waa7da… la2, mish hina dilwa2ti. | conversation: One moment… No, not here right now. |  |
-| `4cb692db5a` | ماشي، هَكَلِّمُه بَعْدين. شُكْرًا! | maashi, hakallimu ba3diin. shukran! | conversation: OK, I'll call later. Thanks! |  |
+| `4cb692db5a` | ماشي، هَكَلِّمُه بَعْدين. شُكْرًا! | maashi, hakallimu ba3diin. shukran! | conversation: OK, I'll call him later. Thanks! |  |
 
 ## Unit 23 · In the city
 
