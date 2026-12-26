@@ -193,6 +193,7 @@ async def main():
     failures = []
     timing = load_timing()
     try:
+        ru.warm(texts)
         await asyncio.gather(*(generate(sem, v, f, t, failures, timing) for t in texts for f, v in VOICES.items()))
         # Every word on its own, recorded separately, for tapping a word in the follow-along text
         # (cutting it out of the phrase clips it or catches a bit of the next word).
@@ -200,6 +201,7 @@ async def main():
         words = sorted({w for t in texts for flat in timing.get(key(t), {}).values() for w in spoken_words(t, flat)} - have)
         texts = texts + words
         PROGRESS['texts'] = texts
+        ru.warm(words)
         await asyncio.gather(*(generate(sem, v, f, t, failures, timing) for t in words for f, v in VOICES.items()))
     finally:  # keep what was fetched even if the run is interrupted
         save_timing(timing, texts)

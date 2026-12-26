@@ -73,6 +73,9 @@ These are the phrases the author is least sure of:
 - **Mona's voice (Salma) says ج as j**, as in Standard Arabic, not the Cairo g: *gidiid* comes out
   *jidiid*. No spelling makes her say g, so her recordings of phrases with ج are the first ones worth
   replacing with a native recording (see [RECORDING-GUIDE.md](RECORDING-GUIDE.md)).
-- **Case endings:** both voices sometimes add Standard Arabic endings (*waladun* for *walad*). The
-  voices get a sukun on each word's last consonant to stop it (`tools/ar.py: tts`), which fixes most;
-  please note any phrase where you still hear one.
+- **Formal Arabic:** the voices read half-marked words the Standard Arabic way (*fursatun* for *fursa*, *al-* for
+  *il-*, *wa* for *wi*, *ashwafak* for *ashuufak*). So each word is written out again for them, fully marked, from the
+  pronunciation guide (`tools/ar.py: spell`); the screen keeps the normal spelling. Please note any phrase that still
+  sounds formal.
+- **ee and oo:** the voices don't have these sounds. *beet* comes out close to *bayt* and *yoom* to *yawm*; in a few
+  everyday words (*feen*, *leeh*, *itneen*, *ba3deen*) they are given *ii* instead, which is closer.

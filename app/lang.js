@@ -32,7 +32,7 @@
     'السَّلامُ': 'is-salaamu', 'إنْ': 'in', 'شاءَ': 'shaa2', 'الحَمْدُ': 'il-7amdu', 'القُرْآن': 'il-qur2aan',
     'قُرْآن': 'qur2aan', 'رَمَضان': 'ramaDaan', 'أيْوَه': 'aywa', 'أيْوة': 'aywa', 'كِده': 'kida', 'كِدَه': 'kida',
     'لِسّه': 'lissa', 'أوي': 'awi', 'أَوِي': 'awi', 'اللي': 'illi', 'أواي': 'away', 'أوْحَش': 'aw7ash', 'أوْعِدَك': 'aw3idak', 'دَه': 'da', 'ودَه': 'wida',
-    'ليه': 'leeh',
+    'ليه': 'leeh', 'بَعْدين': 'ba3deen', 'وبَعْدين': 'wiba3deen',
   }).map(([k, v]) => [NORM(k), v]));
 
   const isMark = c => MARKS.test(c);
