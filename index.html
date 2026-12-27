@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Learn Egyptian Arabic by Ear</title>
   <meta name="description" content="Free audio-first Egyptian Arabic course: listen, recall out loud, train your ear for long vowels and the throat sounds, learn the Arabic letters, and review with spaced repetition.">
-  <link rel="stylesheet" href="app/style.css?v=17">
+  <link rel="stylesheet" href="app/style.css?v=18">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#006c35">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -163,6 +163,7 @@
         <button role="tab" data-pane="sounds">Sounds</button>
         <button role="tab" data-pane="tones">Long and short</button>
         <button role="tab" data-pane="read">Read</button>
+        <button role="tab" data-pane="write">Write</button>
         <button role="tab" data-pane="progress">Progress</button>
       </nav>
       <div class="pane" data-pane="learn" role="tabpanel">
@@ -239,6 +240,15 @@
           <p class="small">Signs, messages and a story made of words from the course. Read one, then answer three questions; at the end you see it with its meaning and can hear all of it.</p>
           <div id="textList"></div>
         </div>
+      </div>
+      <!-- Write: each letter traced, then written from memory -->
+      <div class="pane" data-pane="write" role="tabpanel" hidden>
+        <p class="eyebrow">Letters · writing by hand</p>
+        <h1 class="next-title">Writing</h1>
+        <button id="startWrite" class="primary start">▶&nbsp; Start</button>
+        <p id="writeStats" class="muted small center"></p>
+        <p class="muted small">First you trace a letter, then you write it from memory, with a finger, a pen or the mouse, and the app checks it. Arabic goes from right to left. Draw the body of the letter first and add the dots after. You practise each shape a letter takes: on its own, at the start, in the middle and at the end of a word. The app looks at the finished shape, not at the order of your strokes. Tap any one below to practise just that one.</p>
+        <div id="writeList"></div>
       </div>
       <div class="pane" data-pane="progress" role="tabpanel" hidden>
         <div class="card">
@@ -524,20 +534,22 @@
     <div id="wordCardBody"></div>
   </div>
 
-  <script src="app/lang.js?v=17"></script>
-  <script src="app/course.js?v=17"></script>
-  <script src="app/dialogues.js?v=17"></script>
-  <script src="app/songs.js?v=17"></script>
-  <script src="app/letters.js?v=17"></script>
-  <script src="app/audio-manifest.js?v=17"></script>
-  <script src="app/audio-timing.js?v=17"></script>
-  <script src="app/audio-fixed.js?v=17"></script>
-  <script src="app/native-audio.js?v=17"></script>
-  <script src="app/etymology.js?v=17"></script>
-  <script src="app/lexicon.js?v=17"></script>
-  <script src="app/tones.js?v=17"></script>
-  <script src="app/drills.js?v=17"></script>
-  <script src="app/texts.js?v=17"></script>
-  <script src="app/app.js?v=17"></script>
+  <script src="app/lang.js?v=18"></script>
+  <script src="app/course.js?v=18"></script>
+  <script src="app/dialogues.js?v=18"></script>
+  <script src="app/songs.js?v=18"></script>
+  <script src="app/letters.js?v=18"></script>
+  <script src="app/audio-manifest.js?v=18"></script>
+  <script src="app/audio-timing.js?v=18"></script>
+  <script src="app/audio-fixed.js?v=18"></script>
+  <script src="app/native-audio.js?v=18"></script>
+  <script src="app/etymology.js?v=18"></script>
+  <script src="app/lexicon.js?v=18"></script>
+  <script src="app/tones.js?v=18"></script>
+  <script src="app/drills.js?v=18"></script>
+  <script src="app/texts.js?v=18"></script>
+  <script src="app/write.js?v=18"></script>
+  <script src="app/trace.js?v=18"></script>
+  <script src="app/app.js?v=18"></script>
 </body>
 </html>
