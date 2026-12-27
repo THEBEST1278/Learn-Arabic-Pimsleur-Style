@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Learn Egyptian Arabic by Ear</title>
   <meta name="description" content="Free audio-first Egyptian Arabic course: listen, recall out loud, train your ear for long vowels and the throat sounds, learn the Arabic letters, and review with spaced repetition.">
-  <link rel="stylesheet" href="app/style.css?v=14">
+  <link rel="stylesheet" href="app/style.css?v=15">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#006c35">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -80,6 +80,7 @@
           <button id="startNew">New words only</button>
         </div>
         <p id="estimate" class="muted small center"></p>
+        <p id="forecast" class="muted small center"></p>
         <!-- Today: what to do next, in order, so the app never asks "where do I start?" -->
         <div id="today" class="card today">
           <div class="today-head">
@@ -178,6 +179,7 @@
           <button id="startLettersNew">New letters only</button>
         </div>
         <p id="lettersEstimate" class="muted small center"></p>
+        <p id="lettersForecast" class="muted small center"></p>
         <p class="muted small">Arabic is written <b>right to left</b>, and most letters join the next one, so each has a few shapes: on its own, at the start, in the middle and at the end of a word (<span lang="ar">ب بـ ـبـ ـب</span>). Only the consonants and the long vowels are letters. The short vowels are small marks above and below (<span lang="ar">بَ</span> ba, <span lang="ar">بِ</span> bi, <span lang="ar">بُ</span> bu), and everyday Arabic leaves them out: you are expected to know the word. This course writes them all. This tab teaches the letters in groups, then the vowel marks and the signs. Two cards each: <i>How do you say this?</i> for reading, <i>Which letter makes this sound?</i> for writing. Turn on <b>Auto</b> to listen hands-free. <b>Long and short</b> shows why the length of a vowel matters. <b>Read</b> gives you phrases you already know by ear, in Arabic letters, to read aloud: after a week, without the vowel marks, as Egyptians write.</p>
 
         <h2 class="card-title section-title">All the letters</h2>
@@ -270,6 +272,24 @@
         <p class="small">Sentences you have never heard, built from words you know. Listen, then pick the meaning. They are not in the lessons, so you have to understand them, not remember them.</p>
         <p id="sentenceStats" class="muted small"></p>
         <button id="startSentences" class="primary wide-btn">▶&nbsp; Start · 10 sentences</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Build the sentence</h2>
+        <p class="small">You see the meaning. Say it out loud, then put the words in order; two of them don't belong. Tap a word to hear it.</p>
+        <p id="sentenceBuildStats" class="muted small"></p>
+        <button id="startSentenceBuild" class="primary wide-btn">▶&nbsp; Start · 8 sentences</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Fill in the blank</h2>
+        <p class="small">A sentence with one word missing, and its meaning. Pick the word that fits.</p>
+        <p id="clozeStats" class="muted small"></p>
+        <button id="startCloze" class="primary wide-btn">▶&nbsp; Start · 10 sentences</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Write what you hear</h2>
+        <p class="small">Dictation. A sentence plays with nothing on the screen. Put it together word by word; tap the circle to hear it again as often as you like.</p>
+        <p id="dictationStats" class="muted small"></p>
+        <button id="startDictation" class="primary wide-btn">▶&nbsp; Start · 8 sentences</button>
       </div>
     </section>
 
@@ -371,7 +391,7 @@
           <h2 class="card-title">How it works</h2>
           <p class="small"><b>Words</b> is audio flashcards with spaced repetition. Every phrase has two cards: <i>What does this mean?</i> trains your ear, <i>How do you say…?</i> trains your mouth. Each card comes back just before you'd forget it. Rate it Again, Good or Easy; <b>Auto</b> hides the buttons, marks everything OK and keeps going. <b>I know this</b> skips a phrase for a week. <b>Learn</b> next to a unit in the list starts that unit now (and the daily Start carries on with it); <b>Replay</b> runs a finished unit again as practice, without changing when its words come back.</p>
           <p class="small"><b>Letters</b> teaches the Arabic letters and vowel marks. <b>Letters › Long and short</b> shows the long and short vowels, the words that differ only by them, and the sounds that are said differently from how they are spelled. <b>Letters › Sounds</b> is quick flashcards for the letters. <b>Letters › Read</b> shows phrases you already know by ear, in Arabic letters, to read aloud.</p>
-          <p class="small"><b>Listen</b> is practice the app marks for you. <i>Long or short</i> trains your ear for the long vowels. <i>Tricky sounds</i> plays one of two words that differ by a single sound: a puff of air, the tongue curled back, a vowel through the nose. <i>New sentences</i> plays a sentence you have never heard, made from words you know, and asks what it means.</p>
+          <p class="small"><b>Listen</b> is practice the app marks for you. <i>Long or short</i> trains your ear for the long vowels. <i>Tricky sounds</i> plays one of two words that differ by a single sound: a puff of air, the tongue curled back, a vowel through the nose. <i>New sentences</i> plays a sentence you have never heard, made from words you know, and asks what it means. The same sentences come back in three more drills: <i>Build the sentence</i> gives you the meaning and you put the words in order, <i>Fill in the blank</i> asks for the missing word, and <i>Write what you hear</i> is dictation.</p>
           <p class="small"><b>Words › Families</b> shows families of words that share a root: <span lang="ar">ك ت ب</span>, writing, in <span lang="ar">كِتاب</span> (a book) and <span lang="ar">مَكْتَب</span> (an office); <span lang="ar">س ل م</span>, peace, in <span lang="ar">سَلام</span> (hello) and <span lang="ar">مَعَ السَّلامة</span> (goodbye).</p>
           <p class="small"><b>Song</b> teaches a song line by line, by ear, then links to it sung. A song's key words also join Words.</p>
           <p class="small"><b>Talk</b> is a Pimsleur-style lesson for each unit, about 20–30 minutes, no buttons needed:</p>
@@ -394,7 +414,7 @@
           </ul>
           <h3 class="card-title" style="margin-top:12px">The voices</h3>
           <p class="small">The voices are Microsoft's Egyptian Arabic computer voices, Shakir (Karim here) and Salma (Mona). They are clear and natural, but they are not people, and now and then they say a word oddly. Recordings by Egyptian speakers replace them phrase by phrase as they come in: turn on <b>Play native speaker recordings</b> in Settings.</p>
-          <p class="muted small">Keys: <kbd>1</kbd> Again · <kbd>2</kbd> Good · <kbd>3</kbd> Easy · <kbd>N</kbd> next · <kbd>K</kbd> know it · <kbd>A</kbd> auto · <kbd>V</kbd> voice · <kbd>R</kbd> replay · <kbd>Space</kbd> pause · <kbd>Esc</kbd> end</p>
+          <p class="muted small">Keys: <kbd>1</kbd> Again · <kbd>2</kbd> Good · <kbd>3</kbd> Easy · <kbd>N</kbd> next · <kbd>K</kbd> know it · <kbd>A</kbd> auto · <kbd>V</kbd> voice · <kbd>R</kbd> replay · <kbd>⇧R</kbd> slow · <kbd>Space</kbd> pause · <kbd>Esc</kbd> end</p>
         </div>
         <p class="center small muted"><span id="appVersion"></span> · <button id="checkUpdate" class="link">Check for updates</button> <span id="updateStatus"></span></p>
       </div>
@@ -432,7 +452,9 @@
         <p class="links">
           <button id="knowLink" class="link">I know this</button>
           <button id="replay" class="link">Replay</button>
+          <button id="replaySlow" class="link" aria-label="Replay slowly">🐢 Slow</button>
           <button id="nextLink" class="link">Next ▸</button>
+          <button id="pauseLink" class="link phone-only">⏸ Pause</button>
         </p>
         <p id="count" class="muted small center"></p>
       </div>
@@ -497,19 +519,19 @@
     <div id="wordCardBody"></div>
   </div>
 
-  <script src="app/lang.js?v=14"></script>
-  <script src="app/course.js?v=14"></script>
-  <script src="app/dialogues.js?v=14"></script>
-  <script src="app/songs.js?v=14"></script>
-  <script src="app/letters.js?v=14"></script>
-  <script src="app/audio-manifest.js?v=14"></script>
-  <script src="app/audio-timing.js?v=14"></script>
-  <script src="app/audio-fixed.js?v=14"></script>
-  <script src="app/native-audio.js?v=14"></script>
-  <script src="app/etymology.js?v=14"></script>
-  <script src="app/lexicon.js?v=14"></script>
-  <script src="app/tones.js?v=14"></script>
-  <script src="app/drills.js?v=14"></script>
-  <script src="app/app.js?v=14"></script>
+  <script src="app/lang.js?v=15"></script>
+  <script src="app/course.js?v=15"></script>
+  <script src="app/dialogues.js?v=15"></script>
+  <script src="app/songs.js?v=15"></script>
+  <script src="app/letters.js?v=15"></script>
+  <script src="app/audio-manifest.js?v=15"></script>
+  <script src="app/audio-timing.js?v=15"></script>
+  <script src="app/audio-fixed.js?v=15"></script>
+  <script src="app/native-audio.js?v=15"></script>
+  <script src="app/etymology.js?v=15"></script>
+  <script src="app/lexicon.js?v=15"></script>
+  <script src="app/tones.js?v=15"></script>
+  <script src="app/drills.js?v=15"></script>
+  <script src="app/app.js?v=15"></script>
 </body>
 </html>
