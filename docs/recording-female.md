@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 930 recorded so far.
+For a woman: these are the forms a woman says. 0 of 971 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1120,3 +1120,49 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7fd4e3d6c3` | لام ألِف | laam alif | name of لا (letter) |  |
 | `6bb99406d2` | ألِف لام | alif laam | name of ال (letter) |  |
 | `ac35c726b8` | الشّاي | ish-shaay | example for ال: the tea |  |
+
+## Short texts
+
+| File name | Arabic | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `0e46c3be43` | فاتِح | faati7 | Signs in town: Open |  |
+| `83dd6b48d5` | قافِل النَّهارْده | 2aafil in-nahaarda | Signs in town: Closed today |  |
+| `84f7cff4e0` | خُروج | khuruug | Signs in town: Exit |  |
+| `86166ba76d` | حَمّام | 7ammaam | Signs in town: Toilet |  |
+| `d1ab376475` | صَيْدَلِيَّة | Seedaliyya | Signs in town: Pharmacy |  |
+| `54ff68eecb` | أهْلًا! أنا اِسْمي مُنى. | ahlan! ana ismi muna. | Mona introduces herself: Hello! My name is Mona. |  |
+| `39979b8fed` | أنا ساكْنة في القاهِرة. | ana saakna fi l-2aahira. | Mona introduces herself: I live in Cairo. |  |
+| `9a16faa32c` | عَنْدي تَلاتين سَنة، وأنا مُدَرِّسة. | 3andi talaatiin sana, wana mudarrisa. | Mona introduces herself: I'm thirty, and I'm a teacher. |  |
+| `b76fd18f18` | أنا مِتْجَوِّزة، وعَنْدي طِفْلَيْن. | ana mitgawwiza, wi3andi Tifleen. | Mona introduces herself: I'm married and I have two children. |  |
+| `37ddbd898a` | لَوْ سَمَحْت، روح السّوق. | law sama7t, ruu7 is-suu2. | A shopping list: Please go to the market. |  |
+| `f96eab3fc1` | لَوْ سَمَحْتي، روحي السّوق. | law sama7ti, ruu7i is-suu2. | A shopping list: Please go to the market. |  |
+| `9737747b25` | مِحْتاجين عيش ولَبَن وبيض. | mi7taagiin 3iish wilaban wibiiD. | A shopping list: We need bread, milk and eggs. |  |
+| `9cd3b93457` | وكيلو طَماطِم. | wikiilu TamaaTim. | A shopping list: And a kilo of tomatoes. |  |
+| `5a30f2f4c0` | ما تِشْتِريش سَمَك: دَه غالي أوي. | ma tishtiriish samak: da ghaali awi. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `c6ba8082e3` | شُكْرًا! أشوفَك بِاللَّيْل. | shukran! ashuufak bil-leel. | A shopping list: Thank you! See you this evening. |  |
+| `c20497b503` | شُكْرًا! أشوفِك بِاللَّيْل. | shukran! ashuufik bil-leel. | A shopping list: Thank you! See you this evening. |  |
+| `a53e1fc454` | أهْلًا! أنا دِلْوَقْتي في إسْكِنْدِرِيَّة. | ahlan! ana dilwa2ti fi iskindiriyya. | A message from Alexandria: Hi! I'm in Alexandria now. |  |
+| `555af1991c` | دي أوِّل مَرّة ليّا هِنا، والمَدينة جَميلة أوي. | di awwil marra lyya hina, wil-madiina gamiila awi. | A message from Alexandria: This is my first time here, and it's very beautiful. |  |
+| `f7207924bf` | إمْبارِح رُحْت المَتْحَف. | imbaari7 ru7t il-mat7af. | A message from Alexandria: Yesterday I went to the museum. |  |
+| `1c13b39e5a` | الأكْل حِلْو أوي، ورِخيص. | il-akl 7ilw awi, wirikhiiS. | A message from Alexandria: The food is very good, and it's cheap. |  |
+| `cee805d509` | بُكْرة الدُّنْيا هَتْمَطَّر، عَشان كِده هَقْعُد في الفُنْدُق. | bukra d-dunya hatmaTTar, 3ashaan kida ha23ud fi l-fundu2. | A message from Alexandria: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `66dd8cc0c5` | وَحَشْتِني! | wa7ashtini! | A message from Alexandria: I miss you! |  |
+| `6beeaa7f2f` | وَحَشْتيني! | wa7ashtiini! | A message from Alexandria: I miss you! |  |
+| `bfa6f7bc21` | أهْلًا يا حَبيبي! عامِل إيه النَّهارْده؟ | ahlan ya 7abiibi! 3aamil eeh in-nahaarda? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `616cd36e7b` | أهْلًا يا حَبيبْتي! عامْلة إيه النَّهارْده؟ | ahlan ya 7abiibti! 3aamla eeh in-nahaarda? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `690f4ed7f5` | ماما بِتْقول إن عَنْدَك سُخونِيَّة. | maama bit2uul in 3andak sukhuuniyya. | A message from Grandma: Your mum says you have a fever. |  |
+| `785c41a741` | ماما بِتْقول إن عَنْدِك سُخونِيَّة. | maama bit2uul in 3andik sukhuuniyya. | A message from Grandma: Your mum says you have a fever. |  |
+| `ebfad95673` | اِشْرَب شاي ونام كِتير. | ishrab shaay wnaam kitiir. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `a0d59836cd` | اِشْرَبي شاي ونامي كِتير. | ishrabi shaay wnaami kitiir. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `8d768e26ff` | ما تْروحْش الشُّغْل بُكْرة. | ma truu7sh ish-shughl bukra. | A message from Grandma: Don't go to work tomorrow. |  |
+| `f5123492c6` | ما تْروحيش الشُّغْل بُكْرة. | ma truu7iish ish-shughl bukra. | A message from Grandma: Don't go to work tomorrow. |  |
+| `ca5541e58d` | أنا بَصَلّيلَك. | ana baSalliilak. | A message from Grandma: I'm praying for you. |  |
+| `ff7e23a5bb` | أنا بَصَلّيلِك. | ana baSalliilik. | A message from Grandma: I'm praying for you. |  |
+| `0683150828` | سَلامْتَك! رَبِّنا يِخَلّيك! | salaamtak! rabbina yikhalliik! | A message from Grandma: Get well soon. God bless you! |  |
+| `3991e02096` | سَلامْتِك! رَبِّنا يِخَلّيكي! | salaamtik! rabbina yikhalliiki! | A message from Grandma: Get well soon. God bless you! |  |
+| `75aa907b9f` | في يَوْم، سارة راحِت السّوق. | fi yoom, saara raa7it is-suu2. | The lost wallet: One day Sara went to the market. |  |
+| `efc4b43cc8` | فَجْأة قالِت: "فين مَحْفَظْتي؟" | fag2a 2aalit: "feen ma7faZti?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `330cfd247e` | كانِت قَلْقانة أوي. | kaanit 2al2aana awi. | The lost wallet: She was very worried. |  |
+| `08f608addd` | راجِل قال: "دي مَحْفَظْتِك؟" | raagil 2aal: "di ma7faZtik?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `1382702d5c` | "أيْوَه! شُكْرًا!" قالِت سارة. | "aywa! shukran!" 2aalit saara. | The lost wallet: “Yes! Thank you!” said Sara. |  |
+| `f516224b3d` | في الآخِر كانِت مَبْسوطة. "الحَمْدُ لِلّه!" | fi l-aakhir kaanit mabsuuTa. "il-7amdu lillaah!" | The lost wallet: In the end she was happy. “Thank God!” |  |

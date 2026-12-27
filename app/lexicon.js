@@ -968,3 +968,38 @@ return {
   "يِهَنّيك": L("may he give you pleasure (to a man)", ["enjoy"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "خُروج": { en: "exit, going out", match: ["exit"] },
+  "حَمّام": { en: "a bathroom, a toilet", match: ["toilet"] },
+  "وعَنْدي": { en: "and I have", match: ["and i have"] },
+  "طِفْلَيْن": { en: "two children", match: ["two children"] },
+  "روح": { en: "go! (to a man)", match: ["go"] },
+  "روحي": { en: "go! (to a woman)", match: ["go"] },
+  "مِحْتاجين": { en: "(we) need", match: ["need"] },
+  "ولَبَن": { en: "and milk", match: ["milk"] },
+  "وبيض": { en: "and eggs", match: ["and eggs"] },
+  "وكيلو": { en: "and a kilo", match: ["and a kilo"] },
+  "تِشْتِريش": { en: "(don't) buy", match: ["buy"] },
+  "ليّا": { en: "for me, my", match: ["my"] },
+  "والمَدينة": { en: "and the city", match: [] },
+  "ورِخيص": { en: "and cheap", match: ["cheap"] },
+  "الفُنْدُق": { en: "the hotel", match: ["the hotel"] },
+  "بِتْقول": { en: "(she) says", match: ["says"] },
+  "إن": { en: "that (he says that…)", match: [] },
+  "اِشْرَب": { en: "drink! (to a man)", match: ["drink"] },
+  "ونام": { en: "and sleep! (to a man)", match: ["and sleep"] },
+  "اِشْرَبي": { en: "drink! (to a woman)", match: ["drink"] },
+  "ونامي": { en: "and sleep! (to a woman)", match: ["and sleep"] },
+  "تْروحْش": { en: "(don't) go (to a man)", match: ["go"] },
+  "تْروحيش": { en: "(don't) go (to a woman)", match: ["go"] },
+  "بَصَلّيلَك": { en: "I pray for you (to a man)", match: ["you"] },
+  "بَصَلّيلِك": { en: "I pray for you (to a woman)", match: ["you"] },
+  "راحِت": { en: "(she) went", match: ["went"] },
+  "قالِت": { en: "(she) said", match: ["said"] },
+  "مَحْفَظْتي": { en: "my wallet", match: ["my wallet"] },
+  "راجِل": { en: "a man", match: ["a man"] },
+  "قال": { en: "(he) said", match: ["said"] },
+  "مَحْفَظْتِك": { en: "your wallet (to a woman)", match: ["your wallet"] },
+});

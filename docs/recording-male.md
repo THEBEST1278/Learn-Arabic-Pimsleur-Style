@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 933 recorded so far.
+For a man: these are the forms a man says. 0 of 950 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1123,3 +1123,25 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7fd4e3d6c3` | لام ألِف | laam alif | name of لا (letter) |  |
 | `6bb99406d2` | ألِف لام | alif laam | name of ال (letter) |  |
 | `ac35c726b8` | الشّاي | ish-shaay | example for ال: the tea |  |
+
+## Short texts
+
+| File name | Arabic | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `0e46c3be43` | فاتِح | faati7 | Signs in town: Open |  |
+| `83dd6b48d5` | قافِل النَّهارْده | 2aafil in-nahaarda | Signs in town: Closed today |  |
+| `84f7cff4e0` | خُروج | khuruug | Signs in town: Exit |  |
+| `86166ba76d` | حَمّام | 7ammaam | Signs in town: Toilet |  |
+| `d1ab376475` | صَيْدَلِيَّة | Seedaliyya | Signs in town: Pharmacy |  |
+| `020b267227` | أهْلًا! آسِف، أنا مِتْأخَّر. | ahlan! aasif, ana mit2akhkhar. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `963da515ec` | الدُّنْيا بِتْمَطَّر أوي. | id-dunya bitmaTTar awi. | A friend who's late: It's raining a lot. |  |
+| `8ce56b361f` | أنا في الأوتوبيس. | ana fi l-ootuubiis. | A friend who's late: I'm on the bus. |  |
+| `dbc945e8a4` | هَكون في القَهْوة كَمان عَشَر دَقايِق. | hakuun fi l-2ahwa kamaan 3ashar da2aayi2. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `da7f60c02f` | أنا جَعان أوي! أشوفَك بَعْدين! | ana ga3aan awi! ashuufak ba3deen! | A friend who's late: I'm very hungry! See you soon! |  |
+| `36811b6071` | أنا جَعان أوي! أشوفِك بَعْدين! | ana ga3aan awi! ashuufik ba3deen! | A friend who's late: I'm very hungry! See you soon! |  |
+| `75aa907b9f` | في يَوْم، سارة راحِت السّوق. | fi yoom, saara raa7it is-suu2. | The lost wallet: One day Sara went to the market. |  |
+| `efc4b43cc8` | فَجْأة قالِت: "فين مَحْفَظْتي؟" | fag2a 2aalit: "feen ma7faZti?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `330cfd247e` | كانِت قَلْقانة أوي. | kaanit 2al2aana awi. | The lost wallet: She was very worried. |  |
+| `08f608addd` | راجِل قال: "دي مَحْفَظْتِك؟" | raagil 2aal: "di ma7faZtik?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `1382702d5c` | "أيْوَه! شُكْرًا!" قالِت سارة. | "aywa! shukran!" 2aalit saara. | The lost wallet: “Yes! Thank you!” said Sara. |  |
+| `f516224b3d` | في الآخِر كانِت مَبْسوطة. "الحَمْدُ لِلّه!" | fi l-aakhir kaanit mabsuuTa. "il-7amdu lillaah!" | The lost wallet: In the end she was happy. “Thank God!” |  |
